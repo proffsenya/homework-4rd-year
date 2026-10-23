@@ -4,7 +4,6 @@ namespace SubarrayOptimization
 {
     public static class MaxSubarrayCalculator
     {
-        // Исходный алгоритм (вариант 8): перебор всех подмассивов "в лоб".
         // Для каждой пары границ (i, j) сумма пересчитывается заново внутренним циклом k.
         // Сложность: O(n^3).
         public static long FindMaxSubarrayBruteForce(int[] arr)
